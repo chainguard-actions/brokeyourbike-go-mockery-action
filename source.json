@@ -4,8 +4,13 @@
   "version": "v0.2.3",
   "commit_sha": "299f0d65a56f262656760625be248bec8ed81dab",
   "url": "https://github.com/brokeyourbike/go-mockery-action",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2"
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/brokeyourbike/go-mockery-action/v0.2.3/sha256-f417c2b8017ddc1518b79f24be158eeb3b4082f756bad3c2984eb364063e0819.tar.gz",
+    "sha256": "f417c2b8017ddc1518b79f24be158eeb3b4082f756bad3c2984eb364063e0819",
+    "size_bytes": 284474
+  }
 }
